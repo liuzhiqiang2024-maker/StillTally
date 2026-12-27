@@ -8,6 +8,8 @@
 
 示例相册无需授权读取个人文件。网页版从 GitHub Pages 加载，文件核对全程在本机完成。处理私人相册时，可以直接下载单个 HTML 文件，断网后双击使用。无需安装或注册。
 
+示例里的 `Coast.png` 在两个相册里各有一份，备份盘只存了一份。[你希望看到提醒吗？在讨论区回一个字母就能告诉我们。](https://github.com/liuzhiqiang2024-maker/StillTally/discussions/1)
+
 ![两个独立目录的选择页面](docs/start.png)
 
 ## 用一分钟试试

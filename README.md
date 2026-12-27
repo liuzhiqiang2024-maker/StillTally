@@ -6,6 +6,8 @@
 
 **[Try a sample album](https://liuzhiqiang2024-maker.github.io/StillTally/?lang=en#demo)**　·　[Compare folders](https://liuzhiqiang2024-maker.github.io/StillTally/)　·　[Download the offline HTML](https://github.com/liuzhiqiang2024-maker/StillTally/releases/latest/download/StillTally.html)
 
+In the sample, `Coast.png` appears in two albums but only once on the backup drive. [Would you want a warning? Share your choice in the discussion.](https://github.com/liuzhiqiang2024-maker/StillTally/discussions/1)
+
 ![StillTally identifies a missing photo, shows two different pictures named River.png and finds renamed copies](docs/demo.gif)
 
 The sample runs without access to your folders. For a private library, download the single HTML file and open it offline. No install, account, uploads or telemetry. The hosted page loads from GitHub Pages. All file comparison runs locally.
