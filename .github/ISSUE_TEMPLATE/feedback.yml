@@ -1,0 +1,31 @@
+name: Share a backup workflow / 分享核对体验
+description: What was hard to verify when moving your library? 哪一步最难核实？
+title: "[Workflow] "
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. Use invented names only. Do not attach personal photos, paths, IDs or reports. 此处公开可见，请勿上传私人文件和核对结果。"
+  - type: dropdown
+    id: storage
+    attributes:
+      label: Where were you moving files? / 备份场景
+      options:
+        - Phone export to computer / 手机导出到电脑
+        - USB or external drive / 移动硬盘
+        - NAS or mounted folder / NAS 或挂载目录
+        - Cloud export / 云相册导出
+        - Other / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: What were you trying to confirm? / 你想确认什么？
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did StillTally solve, and what was still unclear? / 哪些问题解决了，哪些仍不确定？
+    validations:
+      required: true

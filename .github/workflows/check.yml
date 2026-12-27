@@ -1,0 +1,22 @@
+name: Check offline build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: node tools/build.cjs --check
+      - run: node --test tests/*.test.cjs
+      - uses: actions/upload-artifact@v7
+        with:
+          name: StillTally-offline
+          path: index.html
+          if-no-files-found: error

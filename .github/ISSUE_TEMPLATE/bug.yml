@@ -1,0 +1,25 @@
+name: Incorrect match or app problem / 核对异常
+description: Describe a reproducible issue without sharing personal files.
+body:
+  - type: markdown
+    attributes:
+      value: "Use invented names and dummy files. Do not include private photos, paths, IDs, reports or fingerprints. 请使用虚构路径和模拟文件，勿上传家庭照片或核对清单。"
+  - type: input
+    id: environment
+    attributes:
+      label: OS, browser version, StillTally version / 运行环境
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction / 复现步骤
+      placeholder: "Example: A/red.jpg and B/blue.jpg are byte-identical. Used folder picker on Windows."
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected and observed results / 预期和实际结果
+    validations:
+      required: true

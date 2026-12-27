@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.csv
+*.log
+StillTally-*.html
+*.zip
+.DS_Store
+Thumbs.db
+.env*
+test-results/
+playwright-report/
